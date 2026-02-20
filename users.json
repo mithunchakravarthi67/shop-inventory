@@ -1,0 +1,14 @@
+{
+  "admin": {
+    "password": "adminpass",
+    "role": "admin"
+  },
+  "staff": {
+    "password": "staffpass",
+    "role": "staff"
+  },
+  "mithun": {
+    "password": "msd666",
+    "role": "admin"
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "aarthi": {
+    "sprice": 80.0,
+    "bprice": 27.0,
+    "qty": 64,
+    "initial_qty": 100,
+    "category": "Shalu",
+    "image": "WhatsApp_Image_2026-01-30_at_10.23.14_AM_1.jpeg",
+    "sold": 36,
+    "added": "2026-01-30 10:26:21"
+  },
+  "ginni": {
+    "sprice": 130.0,
+    "bprice": 37.0,
+    "qty": 20,
+    "initial_qty": 60,
+    "category": "Shalu",
+    "image": "WhatsApp_Image_2026-01-30_at_10.23.13_AM.jpeg",
+    "sold": 40,
+    "added": "2026-01-30 10:27:13"
+  },
+  "welcom": {
+    "sprice": 115.0,
+    "bprice": 31.0,
+    "qty": 60,
+    "initial_qty": 60,
+    "category": "Shalu",
+    "image": "WhatsApp_Image_2026-01-30_at_10.23.13_AM_1.jpeg",
+    "sold": 0,
+    "added": "2026-01-30 10:27:54"
+  },
+  "riya": {
+    "sprice": 115.0,
+    "bprice": 32.0,
+    "qty": 27,
+    "initial_qty": 60,
+    "category": "Shalu",
+    "image": "WhatsApp_Image_2026-01-30_at_10.23.14_AM.jpeg",
+    "sold": 33,
+    "added": "2026-01-30 10:15:15"
+  },
+  "hara 1": {
+    "sprice": 70.0,
+    "bprice": 33.0,
+    "qty": 30,
+    "initial_qty": 80,
+    "category": "Mani hara",
+    "image": "hara1.jpeg",
+    "sold": 50,
+    "added": "2026-01-30 11:09:21"
+  },
+  "kannada shalu": {
+    "sprice": 45.0,
+    "bprice": 21.0,
+    "qty": 400,
+    "initial_qty": 400,
+    "category": "Shalu",
+    "image": "kannadashalu.jpeg",
+    "sold": 10,
+    "added": "2026-01-30 11:09:33"
+  },
+  "5 line gold": {
+    "sprice": 350.0,
+    "bprice": 185.0,
+    "qty": 3,
+    "initial_qty": 7,
+    "category": "Mani hara",
+    "image": "hara350.jpeg",
+    "sold": 4,
+    "added": "2026-01-30 14:02:50"
+  },
+  "yelhaki hara": {
+    "sprice": 550.0,
+    "bprice": 280.0,
+    "qty": 2,
+    "initial_qty": 6,
+    "category": "Mani hara",
+    "image": "hara_550.jpeg",
+    "sold": 4,
+    "added": "2026-01-30 14:04:05"
+  },
+  "5 linesidhu": {
+    "sprice": 300.0,
+    "bprice": 150.0,
+    "qty": 24,
+    "initial_qty": 25,
+    "category": "Mani hara",
+    "image": "hara300.jpeg",
+    "sold": 0,
+    "added": "2026-01-30 13:46:29"
+  },
+  "5 line woollen": {
+    "sprice": 470.0,
+    "bprice": 235.0,
+    "qty": 11,
+    "initial_qty": 15,
+    "category": "Mani hara",
+    "image": "hara470.jpeg",
+    "sold": 2,
+    "added": "2026-01-30 13:48:08"
+  },
+  "kannada flag 22*35": {
+    "sprice": 35.0,
+    "bprice": 6.0,
+    "qty": 500,
+    "initial_qty": 500,
+    "category": "Flags",
+    "image": "kannada_35.jpeg",
+    "sold": 0,
+    "added": "2026-01-30 14:11:47"
+  },
+  "kannada flag 20*30": {
+    "sprice": 30.0,
+    "bprice": 14.0,
+    "qty": 60,
+    "initial_qty": 60,
+    "category": "Flags",
+    "image": "kannada_30.jpeg",
+    "sold": 0,
+    "added": "2026-01-30 14:14:36"
+  },
+  "kannada 14*21": {
+    "sprice": 18.0,
+    "bprice": 12.0,
+    "qty": 100,
+    "initial_qty": 100,
+    "category": "Flags",
+    "image": "kannada_18.jpeg",
+    "sold": 0,
+    "added": "2026-01-30 14:17:50"
+  },
+  "om flag 30*40": {
+    "sprice": 60.0,
+    "bprice": 28.0,
+    "qty": 88,
+    "initial_qty": 95,
+    "category": "Flags",
+    "image": "om60.jpeg",
+    "sold": 7,
+    "added": "2026-01-30 14:22:39"
+  },
+  "om 20*30": {
+    "sprice": 35.0,
+    "bprice": 17.0,
+    "qty": 180,
+    "initial_qty": 180,
+    "category": "Flags",
+    "image": "om35.jpeg",
+    "sold": 0,
+    "added": "2026-01-30 14:23:56"
+  },
+  "om 40*60": {
+    "sprice": 120.0,
+    "bprice": 58.0,
+    "qty": 0,
+    "initial_qty": 40,
+    "category": "Flags",
+    "image": "om_120.jpeg",
+    "sold": 40,
+    "added": "2026-01-30 14:26:20"
+  },
+  "om 20*20": {
+    "sprice": 18.0,
+    "bprice": 7.5,
+    "qty": 460,
+    "initial_qty": 100,
+    "category": "Flags",
+    "image": "",
+    "sold": 890,
+    "added": "2026-01-30 14:27:53"
+  },
+  "green shalu": {
+    "sprice": 45.0,
+    "bprice": 28.0,
+    "qty": 48,
+    "initial_qty": 50,
+    "category": "Religion shalu",
+    "image": "green_shalu.jpeg",
+    "sold": 2,
+    "added": "2026-01-31 11:32:46"
+  },
+  "blue shalu": {
+    "sprice": 45.0,
+    "bprice": 28.0,
+    "qty": 50,
+    "initial_qty": 50,
+    "category": "Religion shalu",
+    "image": "blue_shalu.jpeg",
+    "sold": 0,
+    "added": "2026-01-31 11:31:57"
+  },
+  "orange shalu": {
+    "sprice": 45.0,
+    "bprice": 26.0,
+    "qty": 198,
+    "initial_qty": 300,
+    "category": "Religion shalu",
+    "image": "orange_shalu_.jpeg",
+    "sold": 102,
+    "added": "2026-01-31 11:34:16"
+  },
+  "yellow buntings": {
+    "sprice": 4.0,
+    "bprice": 2.0,
+    "qty": 1000,
+    "initial_qty": 1000,
+    "category": "Buntings",
+    "image": "yellow_buntings.jpeg",
+    "sold": 0,
+    "added": "2026-01-31 11:35:34"
+  },
+  "blue buntings": {
+    "sprice": 4.0,
+    "bprice": 2.0,
+    "qty": 1000,
+    "initial_qty": 1000,
+    "category": "Buntings",
+    "image": "blue_buntings_.jpeg",
+    "sold": 0,
+    "added": "2026-01-31 11:36:17"
+  },
+  "orange buntings": {
+    "sprice": 3.5,
+    "bprice": 1.5,
+    "qty": 1700,
+    "initial_qty": 1500,
+    "category": "Buntings",
+    "image": "",
+    "sold": 25300,
+    "added": "2026-01-31 11:38:23"
+  },
+  "orange buntings small": {
+    "sprice": 2.5,
+    "bprice": 1.15,
+    "qty": 1000,
+    "initial_qty": 1000,
+    "category": "Buntings",
+    "image": "orange_buntings_small_.jpeg",
+    "sold": 0,
+    "added": "2026-01-31 11:39:08"
+  },
+  "hara 700": {
+    "sprice": 700.0,
+    "bprice": 330.0,
+    "qty": 2,
+    "initial_qty": 10,
+    "category": "Mani hara",
+    "image": "hara_700.jpeg",
+    "sold": 8,
+    "added": "2026-01-31 11:40:39"
+  },
+  "hara 150": {
+    "sprice": 150.0,
+    "bprice": 55.0,
+    "qty": 15,
+    "initial_qty": 100,
+    "category": "Mani hara",
+    "image": "hara_150.jpeg",
+    "sold": 85,
+    "added": "2026-01-31 11:41:48"
+  },
+  "shalu 443": {
+    "sprice": 180.0,
+    "bprice": 110.0,
+    "qty": 0,
+    "initial_qty": 20,
+    "category": "Shalu",
+    "image": "",
+    "sold": 20,
+    "added": "2026-01-31 11:48:56"
+  },
+  "hara 300 new": {
+    "sprice": 300.0,
+    "bprice": 155.0,
+    "qty": 10,
+    "initial_qty": 20,
+    "category": "Mani hara",
+    "image": "hara_300_new.jpeg",
+    "sold": 10,
+    "added": "2026-02-01 11:59:22"
+  },
+  "peta 200": {
+    "sprice": 200.0,
+    "bprice": 90.0,
+    "qty": 3,
+    "initial_qty": 4,
+    "category": "Peta",
+    "image": "peta_220.jpeg",
+    "sold": 1,
+    "added": "2026-02-01 12:06:14"
+  },
+  "salem shalu": {
+    "sprice": 160.0,
+    "bprice": 85.0,
+    "qty": 12,
+    "initial_qty": 50,
+    "category": "Shalu",
+    "image": "shalu_180.jpeg",
+    "sold": 38,
+    "added": "2026-02-04 21:29:45"
+  },
+  "peta 150": {
+    "sprice": 150.0,
+    "bprice": 82.0,
+    "qty": 0,
+    "initial_qty": 9,
+    "category": "Peta",
+    "image": "peta_150.jpeg",
+    "sold": 49,
+    "added": "2026-02-01 12:05:34"
+  },
+  "peta 100": {
+    "sprice": 100.0,
+    "bprice": 45.0,
+    "qty": 4,
+    "initial_qty": 7,
+    "category": "Peta",
+    "image": "peta_100.jpeg",
+    "sold": 2,
+    "added": "2026-02-01 11:58:46"
+  },
+  "hanuman 40*60": {
+    "sprice": 120.0,
+    "bprice": 58.0,
+    "qty": 10,
+    "initial_qty": 60,
+    "category": "Flags",
+    "image": "hanuman_120.jpeg",
+    "sold": 50,
+    "added": "2026-02-08 21:44:35"
+  },
+  "disco gold": {
+    "sprice": 350.0,
+    "bprice": 115.0,
+    "qty": 44,
+    "initial_qty": 1,
+    "category": "Shalu",
+    "image": "discogold.jpeg",
+    "sold": 48,
+    "added": "2026-01-30 11:08:26"
+  },
+  "easter": {
+    "sprice": 240.0,
+    "bprice": 80.0,
+    "qty": 48,
+    "initial_qty": 50,
+    "category": "Shalu",
+    "image": "easter.jpeg",
+    "sold": 2,
+    "added": "2026-02-11 21:37:53"
+  },
+  "301": {
+    "sprice": 140.0,
+    "bprice": 40.0,
+    "qty": 100,
+    "initial_qty": 100,
+    "category": "Shalu",
+    "image": "301.jpeg",
+    "sold": 0,
+    "added": "2026-02-11 21:38:48"
+  },
+  "paras": {
+    "sprice": 140.0,
+    "bprice": 46.0,
+    "qty": 100,
+    "initial_qty": 100,
+    "category": "Shalu",
+    "image": "paras.jpeg",
+    "sold": 0,
+    "added": "2026-02-11 21:39:42"
+  },
+  "chess": {
+    "sprice": 160.0,
+    "bprice": 48.0,
+    "qty": 100,
+    "initial_qty": 100,
+    "category": "Shalu",
+    "image": "chess.jpeg",
+    "sold": 0,
+    "added": "2026-02-11 21:40:28"
+  },
+  "shub print": {
+    "sprice": 225.0,
+    "bprice": 75.0,
+    "qty": 39,
+    "initial_qty": 50,
+    "category": "",
+    "image": "shub_print.jpeg",
+    "sold": 11,
+    "added": "2026-02-11 21:41:09"
+  },
+  "chutki": {
+    "sprice": 150.0,
+    "bprice": 48.0,
+    "qty": 100,
+    "initial_qty": 100,
+    "category": "Shalu",
+    "image": "chutki.jpeg",
+    "sold": 0,
+    "added": "2026-02-11 21:42:38"
+  },
+  "mehak": {
+    "sprice": 220.0,
+    "bprice": 69.0,
+    "qty": 48,
+    "initial_qty": 50,
+    "category": "Shalu",
+    "image": "mehak.jpeg",
+    "sold": 2,
+    "added": "2026-02-11 21:43:25"
+  },
+  "jay shree": {
+    "sprice": 260.0,
+    "bprice": 95.0,
+    "qty": 26,
+    "initial_qty": 30,
+    "category": "Shalu",
+    "image": "jay_shree.jpeg",
+    "sold": 4,
+    "added": "2026-02-11 21:44:13"
+  },
+  "h softy": {
+    "sprice": 250.0,
+    "bprice": 85.0,
+    "qty": 30,
+    "initial_qty": 30,
+    "category": "Shalu",
+    "image": "h_shofty.jpeg",
+    "sold": 0,
+    "added": "2026-02-11 21:44:50"
+  },
+  "shivaji 40*60": {
+    "sprice": 120.0,
+    "bprice": 58.0,
+    "qty": 28,
+    "initial_qty": 30,
+    "category": "Flags",
+    "image": "",
+    "sold": 2,
+    "added": "2026-02-18 21:28:21"
+  }
+}

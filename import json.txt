@@ -1,0 +1,156 @@
+import json
+import os
+import webbrowser
+from flask import Flask, render_template_string, request, redirect, url_for
+from werkzeug.utils import secure_filename
+
+app = Flask(__name__)
+DATA_FILE = "products.json"
+UPLOAD_FOLDER = "static"
+os.makedirs(UPLOAD_FOLDER, exist_ok=True)
+
+def load_products():
+    try:
+        with open(DATA_FILE, "r") as f:
+            return json.load(f)
+    except:
+        return {}
+
+def save_products(products):
+    with open(DATA_FILE, "w") as f:
+        json.dump(products, f)
+
+products = load_products()
+
+page = """
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shop Inventory</title>
+</head>
+<body>
+    <h2>🛒 Shop Inventory System</h2>
+    
+    <h3>Add Product</h3>
+    <form method="POST" action="/add" enctype="multipart/form-data">
+        Product Name: <input type="text" name="name" required>
+        Price: <input type="number" step="0.01" name="price" required>
+        Image: <input type="file" name="image"> <button type="submit">+</button>
+    </form>
+    
+    <h3>Search Product</h3>
+    <form method="POST" action="/search">
+        Product Name: <input type="text" name="name" required>
+        Price: <input type="number" step="0.01" name="price" value="{{ search_price }}" readonly>
+        Quantity: <input type="number" name="qty" value="1" min="1" required>
+        Discount (%): <input type="number" step="0.01" name="discount" value="0">
+        <button type="submit">Search</button>
+    </form>
+    
+    <h3>View All Products</h3>
+    <a href="/view">Click here to see all products</a>
+    
+    {% if result %}
+        <h3>Result</h3>
+        <p>{{ result }}</p>
+        {% if image %}
+            <img src="{{ url_for('static', filename=image) }}" alt="Product Image" width="200">
+        {% endif %}
+    {% endif %}
+    
+    {% if table %}
+        <h3>All Products</h3>
+        <form method="POST" action="/update" enctype="multipart/form-data">
+        <table border="1" cellpadding="5">
+            <tr><th>Product</th><th>Price</th><th>Image</th><th>Update</th></tr>
+            {% for name, info in table.items() %}
+                <tr>
+                    <td><input type="text" name="name_{{ loop.index }}" value="{{ name }}"></td>
+                    <td><input type="number" step="0.01" name="price_{{ loop.index }}" value="{{ info['price'] }}"></td>
+                    <td>
+                        {% if info['image'] %}
+                            <img src="{{ url_for('static', filename=info['image']) }}" width="100"><br>
+                        {% else %}
+                            No image
+                        {% endif %}
+                        <input type="file" name="image_{{ loop.index }}">
+                    </td>
+                    <td><button type="submit" name="update" value="{{ loop.index }}">Save</button></td>
+                </tr>
+            {% endfor %}
+        </table>
+        </form>
+    {% endif %}
+</body>
+</html>
+"""
+
+@app.route("/", methods=["GET"])
+def home():
+    return render_template_string(page)
+
+@app.route("/add", methods=["POST"])
+def add_product():
+    name = request.form["name"]
+    price = float(request.form["price"])
+    image_file = request.files.get("image")
+    image_filename = ""
+
+    if image_file and image_file.filename.strip() != "":
+        image_filename = secure_filename(image_file.filename).lower()
+        image_path = os.path.join(UPLOAD_FOLDER, image_filename)
+        image_file.save(image_path)
+
+    products[name.lower()] = {"price": price, "image": image_filename}
+    save_products(products)
+    return redirect(url_for("home"))
+
+@app.route("/search", methods=["POST"])
+def search_product():
+    name = request.form["name"].lower()
+    qty = int(request.form.get("qty", 1))
+    discount = float(request.form.get("discount", 0))
+
+    if name in products:
+        price = products[name]["price"]
+        image = products[name]["image"]
+
+        total_price = price * qty
+        final_price = total_price - (total_price * discount / 100)
+
+        return render_template_string(
+            page,
+            result=f"{name} → Price ₹{price} × Qty {qty} = ₹{total_price:.2f}, After {discount}% discount → ₹{final_price:.2f}",
+            image=image,
+            search_price=price
+        )
+    else:
+        return render_template_string(page, result="❌ Product not found", search_price="")
+
+@app.route("/view", methods=["GET"])
+def view_products():
+    return render_template_string(page, table=products)
+
+@app.route("/update", methods=["POST"])
+def update_product():
+    index = request.form["update"]
+    keys = list(products.keys())
+    old_name = keys[int(index)-1]
+    new_name = request.form[f"name_{index}"].lower()
+    new_price = float(request.form[f"price_{index}"])
+    image_file = request.files.get(f"image_{index}")
+    image_filename = products[old_name]["image"]
+
+    if image_file and image_file.filename.strip() != "":
+        image_filename = secure_filename(image_file.filename).lower()
+        image_path = os.path.join(UPLOAD_FOLDER, image_filename)
+        image_file.save(image_path)
+
+    products.pop(old_name)
+    products[new_name] = {"price": new_price, "image": image_filename}
+    save_products(products)
+    return redirect(url_for("view_products"))
+
+if __name__ == "__main__":
+    webbrowser.open("http://127.0.0.1:5000")
+    app.run(debug=True)
